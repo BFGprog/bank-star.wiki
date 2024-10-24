@@ -1,6 +1,3 @@
-<table> 
-<tr>
-</table>
 <table>
     <tr>
         <td>Требование</td>
