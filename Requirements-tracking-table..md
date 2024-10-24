@@ -1,5 +1,5 @@
 <table> 
-<tr></tr>
+<tr>
 </table>
 <table>
     <tr>
