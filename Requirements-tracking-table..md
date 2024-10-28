@@ -9,7 +9,7 @@
         <td>1.1. </td>
         <td> Реализовать сервис как SpringBoot-приложение.</td>
         <td> Высокий</td>
-        <td>Сделать MVP(создать проект на базе Spring Boot)</td>
+        <td>Сделать MVP на базе Spring Boot</td>
     </tr>
     <tr>
         <td>1.2. </td>
