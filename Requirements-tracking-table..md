@@ -15,10 +15,12 @@
         <td>1.2. </td>
         <td> Сервис должен использовать предоставленную базу данных в качестве источника данных.</td>
         <td> Высокий</td>
-        <td>[Сделать MVP(добавить БД)](https://github.com/users/Norekhov/projects/2/views/1?pane=issue&itemId=82650301)</td>
+        <td> Сделать MVP(добавить БД)</td>
     </tr>
-     <tr>
-        <td> </td>
-        <td> </td>
+      <tr>
+        <td>1.3. </td>
+        <td> Сервис должен предоставлять один метод REST API: GET /recommendation/<user_id>.</td>
+        <td> Высокий</td>
+        <td> Написать сервис для Rules</td>
     </tr>
 </table>
