@@ -24,4 +24,11 @@
         <td> Высокий</td>
         <td> Написать сервис для Rules</td>
     </tr>
+</tr>
+      <tr>
+        <td>1.4. </td>
+        <td> Для хранения правил рекомендаций создать вторую базу данных.</td>
+        <td> Средний</td>
+        <td> [Добавить новую БД](https://github.com/users/Norekhov/projects/2/views/1?pane=issue&itemId=83675537)</td>
+    </tr>
 </table>
