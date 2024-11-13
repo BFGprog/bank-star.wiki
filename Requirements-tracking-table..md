@@ -44,7 +44,7 @@
         <td>1.6. </td>
         <td> Правила рекомендаций отражены в классах </td>
         <td> Высокий</td>
-        <td> Создать классы рекомендаций Invest 500,Top Saving,SimpleCredit</td>
+        <td> <a href="">Создать классы рекомендаций Invest 500,Top Saving,SimpleCredit</a></td>
     </tr>
     <tr>
         <td>1.7. </td>
