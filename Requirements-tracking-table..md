@@ -25,7 +25,7 @@
         <td>1.3. </td>
         <td> Сервис должен выставлять один метод REST API: GET /recommendation/<user_id>.</td>
         <td> Высокий </td>
-        <td> Написать сервис для Rules</td>
+        <td> Написать сервис getRecommendations</td>
     </tr>
     </tr>
       <tr>
