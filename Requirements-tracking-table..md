@@ -10,13 +10,13 @@
     </tr>
     <tr>
         <td>1.1. </td>
-        <td> Реализовать сервис как SpringBoot-приложение.</td>
+        <td> Создать проект на базе Spring Boot.</td>
         <td> Высокий</td>
         <td><a href="https://github.com/users/BFGprog/projects/2/views/1?layout=table&pane=issue&itemId=84036697">Сделать MVP на базе Spring Boot</a></td>
     </tr>
     <tr>
         <td>1.2. </td>
-        <td> Сервис должен использовать предоставленную базу данных в качестве источника данных.</td>
+        <td> Добавить в проект приложенную базу данных.</td>
         <td> Высокий</td>
         <td> Сделать MVP(добавить БД)</td>
     </tr>
