@@ -16,14 +16,14 @@
     </tr>
     <tr>
         <td>1.2. </td>
-        <td> >Добавить в проект приложенную базу данных.</a> </td>
-        <td> Высокий</td>
+        <td> Добавить в проект приложенную базу данных.</a> </td>
+        <td> Высокий </td>
         <td> <a href="https://github.com/users/BFGprog/projects/2/views/1?layout=table&pane=issue&itemId=84036551"> Подключить базу данных </a></td>
     </tr>
       <tr>
         <td>1.3. </td>
         <td> Сервис должен предоставлять один метод REST API: GET /recommendation/<user_id>.</td>
-        <td> Высокий</td>
+        <td> Высокий </td>
         <td> Написать сервис для Rules</td>
     </tr>
 </tr>
