@@ -2,17 +2,18 @@
 ***
 <table>
   <h2>  <tr>
-        <td>ID</td>
-        <td>Требование</td>
-        <td>Приоритет</td>
-        <td>Задача</td>
+            <td>ID</td>
+            <td>Требование</td>
+            <td>Приоритет</td>
+            <td>Задача</td>
 </h2>
         </tr>
          <tr>
-        <td>1.1. </td>
-        <td> Создать проект на базе Spring Boot.</td>
-        <td> Высокий</td>
-        <td><a href="https://github.com/users/BFGprog/projects/2/views/1?layout=table&pane=issue&itemId=84036697">Сделать MVP на базе Spring Boot</a></td>
+            <td>1.1. </td>
+            <td> Создать проект на базе Spring Boot.</td>
+            <td> Высокий</td>
+            <td><a href="https://github.com/users/BFGprog/projects/2/views/1?layout=table&pane=issue&itemId=84036697">Сделать MVP на базе Spring Boot</a> 
+            </td>
       </tr>
       <tr>
         <td>1.2. </td>
