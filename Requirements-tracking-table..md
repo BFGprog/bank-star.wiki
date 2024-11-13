@@ -11,7 +11,6 @@
         <td> Реализовать сервис как SpringBoot-приложение.</td>
         <td> Высокий</td>
         <td><a href="url">Сделать MVP на базе Spring Boot</a></td>
-          
     </tr>
     <tr>
         <td>1.2. </td>
