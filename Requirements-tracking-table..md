@@ -25,7 +25,7 @@
         <td>1.3. </td>
         <td> Сервис должен выставлять один метод REST API: GET /recommendation/<user_id>.</td>
         <td> Высокий </td>
-        <td> Написать сервис getRecommendations</td>
+        <td> <a href=https://github.com/users/BFGprog/projects/2/views/1?layout=table&pane=issue&itemId=84036844>Написать сервис getRecommendations</a></td>
     </tr>
     </tr>
       <tr>
