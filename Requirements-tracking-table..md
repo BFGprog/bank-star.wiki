@@ -22,7 +22,7 @@
     </tr>
       <tr>
         <td>1.3. </td>
-        <td> Сервис должен предоставлять один метод REST API: GET /recommendation/<user_id>.</td>
+        <td> Сервис должен выставлять один метод REST API: GET /recommendation/<user_id>.</td>
         <td> Высокий </td>
         <td> Написать сервис для Rules</td>
     </tr>
