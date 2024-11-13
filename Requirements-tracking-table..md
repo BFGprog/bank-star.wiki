@@ -29,7 +29,8 @@
         <td>1.4. </td>
         <td> Для хранения правил рекомендаций создать вторую базу данных.</td>
         <td> Средний</td>
-        <td> <a href="[url](https://github.com/users/BFGprog/projects/2/views/1?pane=issue&itemId=84036551)">Добавить новую БД</a></td>
+        <td> <a href="">Добавить новую БД</a></td>
+              
     </tr>
     <tr>
         <td>1.5. </td>
