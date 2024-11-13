@@ -10,7 +10,7 @@
         <td>1.1. </td>
         <td> Реализовать сервис как SpringBoot-приложение.</td>
         <td> Высокий</td>
-        <td><a href="url">Сделать MVP на базе Spring Boot</a></td>
+        <td><a href="(https://github.com/users/BFGprog/projects/2/views/1?layout=table&pane=issue&itemId=84036697)">Сделать MVP на базе Spring Boot</a></td>
     </tr>
     <tr>
         <td>1.2. </td>
