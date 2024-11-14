@@ -68,7 +68,7 @@
         <td>1.10. </td>
         <td> Разработать ведение статистики срабатывания динамических правил и .</td>
         <td> Средний</td>
-        <td> <a href="">Реализовать получение статистики через запрос /rule/stats </a></td>
+        <td> <a href="https://github.com/users/BFGprog/projects/2/views/1?layout=table&pane=issue&itemId=87190472">Реализовать получение статистики через запрос /rule/stats </a></td>
     </tr>
 </table>
 ***
